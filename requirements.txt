@@ -1,0 +1,11 @@
+streamlit>=1.40
+pandas>=2.0
+numpy
+plotly>=5.20
+# Model inference (live predictor)
+torch
+transformers
+# Optional: topic prediction + saved Prophet model
+bertopic
+sentence-transformers
+prophet
